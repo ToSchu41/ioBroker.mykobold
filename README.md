@@ -1,8 +1,10 @@
-# ioBroker.mykobold
+# ioBroker.myKobold
 
 Steuert einen Vorwerk Kobold VR200 über das MyKobold-Konto. Die Einmalcode-Anmeldung, Geräteerkennung und Befehle orientieren sich an der [Home-Assistant-Integration von bndtblds](https://github.com/bndtblds/homeassistant-vorwerk) und der [pybotvac-Protokollreferenz](https://github.com/stianaske/pybotvac). Der Adapter läuft in Node.js und verwendet die inoffizielle MyKobold-Cloud-Schnittstelle.
 
 ## Installation
+
+Der GitHub-Repositoryname lautet `ioBroker.myKobold`. Der npm-Paketname ist `iobroker.mykobold`, die Adapter-ID in ioBroker lautet `mykobold`.
 
 Voraussetzungen sind Node.js ab 20, ioBroker js-controller ab 6, Admin ab 7 und ein VR200, der im MyKobold-Konto eingerichtet ist.
 
@@ -10,6 +12,12 @@ Voraussetzungen sind Node.js ab 20, ioBroker js-controller ab 6, Admin ab 7 und 
 
    ```sh
    iobroker url "https://github.com/ToSchu41/ioBroker.myKobold/releases/download/v0.1.0/iobroker.mykobold-0.1.0.tgz" mykobold
+   ```
+
+   Für die Installation direkt aus dem Git-Tag gib die Adapter-ID als zweiten Parameter an. So verwendet ioBroker auf Linux den Paketnamen in Kleinbuchstaben.
+
+   ```sh
+   iobroker url "https://github.com/ToSchu41/ioBroker.myKobold#v0.1.0" mykobold
    ```
 
    Für eine Installation aus einer lokalen Datei lade das Paket auf den Host und ersetze die URL durch den absoluten Dateipfad.
