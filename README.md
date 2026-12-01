@@ -1,23 +1,23 @@
-# ioBroker.myKobold
+# ioBroker.mykobold
 
 Steuert einen Vorwerk Kobold VR200 über das MyKobold-Konto. Die Einmalcode-Anmeldung, Geräteerkennung und Befehle orientieren sich an der [Home-Assistant-Integration von bndtblds](https://github.com/bndtblds/homeassistant-vorwerk) und der [pybotvac-Protokollreferenz](https://github.com/stianaske/pybotvac). Der Adapter läuft in Node.js und verwendet die inoffizielle MyKobold-Cloud-Schnittstelle.
 
 ## Installation
 
-Der GitHub-Repositoryname lautet `ioBroker.myKobold`. Der npm-Paketname ist `iobroker.mykobold`, die Adapter-ID in ioBroker lautet `mykobold`.
+Der GitHub-Repositoryname lautet `ioBroker.mykobold`. Der npm-Paketname ist `iobroker.mykobold`, die Adapter-ID in ioBroker lautet `mykobold`.
 
 Voraussetzungen sind Node.js ab 20, ioBroker js-controller ab 6, Admin ab 7 und ein VR200, der im MyKobold-Konto eingerichtet ist.
 
-1. Installiere das [Release-Paket v0.1.0](https://github.com/ToSchu41/ioBroker.myKobold/releases/download/v0.1.0/iobroker.mykobold-0.1.0.tgz) auf dem ioBroker-Host direkt per HTTPS. Der zweite Parameter ist der Adaptername in Kleinbuchstaben.
+1. Installiere das [Release-Paket v0.1.0](https://github.com/ToSchu41/ioBroker.mykobold/releases/download/v0.1.0/iobroker.mykobold-0.1.0.tgz) auf dem ioBroker-Host direkt per HTTPS. Der zweite Parameter ist der Adaptername in Kleinbuchstaben.
 
    ```sh
-   iobroker url "https://github.com/ToSchu41/ioBroker.myKobold/releases/download/v0.1.0/iobroker.mykobold-0.1.0.tgz" mykobold
+   iobroker url "https://github.com/ToSchu41/ioBroker.mykobold/releases/download/v0.1.0/iobroker.mykobold-0.1.0.tgz" mykobold
    ```
 
-   Für die Installation direkt aus dem Git-Tag gib die Adapter-ID als zweiten Parameter an. So verwendet ioBroker auf Linux den Paketnamen in Kleinbuchstaben.
+   Für die Installation direkt aus dem Git-Tag gib die Adapter-ID als zweiten Parameter an. Damit ist die Adapter-ID beim Import eindeutig.
 
    ```sh
-   iobroker url "https://github.com/ToSchu41/ioBroker.myKobold#v0.1.0" mykobold
+   iobroker url "https://github.com/ToSchu41/ioBroker.mykobold#v0.1.0" mykobold
    ```
 
    Für eine Installation aus einer lokalen Datei lade das Paket auf den Host und ersetze die URL durch den absoluten Dateipfad.
