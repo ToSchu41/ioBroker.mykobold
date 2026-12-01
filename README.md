@@ -6,11 +6,17 @@ Steuert einen Vorwerk Kobold VR200 über das MyKobold-Konto. Die Einmalcode-Anme
 
 Voraussetzungen sind Node.js ab 20, ioBroker js-controller ab 6, Admin ab 7 und ein VR200, der im MyKobold-Konto eingerichtet ist.
 
-1. Kopiere `iobroker.mykobold-0.1.0.tgz` auf den ioBroker-Host an einen Ort, den der ioBroker-Dienst lesen kann.
-2. Führe diese Befehle auf dem Host im ioBroker-Installationsverzeichnis aus. Unter Linux liegt es häufig unter `/opt/iobroker`. Ersetze den Paketpfad durch den tatsächlichen absoluten Pfad.
+1. Installiere das [Release-Paket v0.1.0](https://github.com/ToSchu41/ioBroker.myKobold/releases/download/v0.1.0/iobroker.mykobold-0.1.0.tgz) auf dem ioBroker-Host direkt per HTTPS. Der zweite Parameter ist der Adaptername in Kleinbuchstaben.
 
    ```sh
-   iobroker url "/absoluter/pfad/iobroker.mykobold-0.1.0.tgz" mykobold
+   iobroker url "https://github.com/ToSchu41/ioBroker.myKobold/releases/download/v0.1.0/iobroker.mykobold-0.1.0.tgz" mykobold
+   ```
+
+   Für eine Installation aus einer lokalen Datei lade das Paket auf den Host und ersetze die URL durch den absoluten Dateipfad.
+
+2. Lege eine Instanz an, falls noch keine existiert.
+
+   ```sh
    iobroker add mykobold
    ```
 
