@@ -1,0 +1,48 @@
+{
+  "type": "panel",
+  "items": {
+    "email": {
+      "type": "text",
+      "label": "MyKobold-E-Mail",
+      "doNotSave": true,
+      "sm": 8
+    },
+    "interval": {
+      "type": "number",
+      "label": "Abrufintervall (Sekunden)",
+      "min": 30,
+      "max": 3600,
+      "sm": 4
+    },
+    "instructions": {
+      "type": "staticText",
+      "text": "Instanz starten, E-Mail eingeben und Code anfordern. Den Code anschließend hier eingeben und Geräte verbinden.",
+      "newLine": true
+    },
+    "request": {
+      "type": "sendTo",
+      "label": "Code anfordern",
+      "command": "requestCode",
+      "jsonData": "{\"email\":\"${data.email}\"}",
+      "showProcess": true,
+      "timeout": 45000,
+      "newLine": true
+    },
+    "otp": {
+      "type": "password",
+      "label": "Einmalcode",
+      "doNotSave": true,
+      "sm": 6,
+      "newLine": true
+    },
+    "pair": {
+      "type": "sendTo",
+      "label": "Geräte verbinden",
+      "command": "pair",
+      "jsonData": "{\"email\":\"${data.email}\",\"otp\":\"${data.otp}\"}",
+      "showProcess": true,
+      "timeout": 45000,
+      "sm": 6
+    }
+  }
+}

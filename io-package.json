@@ -1,0 +1,69 @@
+{
+  "common": {
+    "name": "mykobold",
+    "version": "0.1.0",
+    "titleLang": {
+      "de": "MyKobold",
+      "en": "MyKobold"
+    },
+    "desc": {
+      "de": "Vorwerk Kobold VR200 über MyKobold steuern",
+      "en": "Control a Vorwerk Kobold VR200 via MyKobold"
+    },
+    "mode": "daemon",
+    "platform": "Javascript/Node.js",
+    "type": "household",
+    "connectionType": "cloud",
+    "dataSource": "poll",
+    "license": "MIT",
+    "icon": "mykobold.svg",
+    "adminUI": {
+      "config": "json"
+    },
+    "messagebox": true,
+    "enabled": false,
+    "dependencies": [
+      {
+        "js-controller": ">=6.0.0"
+      }
+    ],
+    "globalDependencies": [
+      {
+        "admin": ">=7.0.0"
+      }
+    ]
+  },
+  "native": {
+    "interval": 60,
+    "credentials": ""
+  },
+  "encryptedNative": [
+    "credentials"
+  ],
+  "protectedNative": [
+    "credentials"
+  ],
+  "instanceObjects": [
+    {
+      "_id": "info",
+      "type": "channel",
+      "common": {
+        "name": "Information"
+      },
+      "native": {}
+    },
+    {
+      "_id": "info.connection",
+      "type": "state",
+      "common": {
+        "name": "Cloud-Verbindung",
+        "type": "boolean",
+        "role": "indicator.connected",
+        "read": true,
+        "write": false,
+        "def": false
+      },
+      "native": {}
+    }
+  ]
+}

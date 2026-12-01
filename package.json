@@ -1,0 +1,21 @@
+{
+  "name": "iobroker.mykobold",
+  "version": "0.1.0",
+  "description": "ioBroker adapter for Vorwerk Kobold VR200 via MyKobold",
+  "main": "main.js",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@iobroker/adapter-core": "^3.2.3"
+  },
+  "files": [
+    "main.js",
+    "lib",
+    "admin",
+    "io-package.json",
+    "README.md",
+    "LICENSE"
+  ]
+}
