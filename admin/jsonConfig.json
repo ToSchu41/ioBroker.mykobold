@@ -41,7 +41,7 @@
       "command": "pair",
       "jsonData": "{\"email\":\"${data.email}\",\"otp\":\"${data.otp}\"}",
       "showProcess": true,
-      "timeout": 45000,
+      "timeout": 75000,
       "sm": 6
     }
   }
