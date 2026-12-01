@@ -20,10 +20,10 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/ToSchu41/ioBroker.myKobold.git"
+    "url": "git+https://github.com/ToSchu41/ioBroker.mykobold.git"
   },
-  "homepage": "https://github.com/ToSchu41/ioBroker.myKobold#readme",
+  "homepage": "https://github.com/ToSchu41/ioBroker.mykobold#readme",
   "bugs": {
-    "url": "https://github.com/ToSchu41/ioBroker.myKobold/issues"
+    "url": "https://github.com/ToSchu41/ioBroker.mykobold/issues"
   }
 }
