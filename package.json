@@ -17,5 +17,13 @@
     "io-package.json",
     "README.md",
     "LICENSE"
-  ]
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ToSchu41/ioBroker.myKobold.git"
+  },
+  "homepage": "https://github.com/ToSchu41/ioBroker.myKobold#readme",
+  "bugs": {
+    "url": "https://github.com/ToSchu41/ioBroker.myKobold/issues"
+  }
 }
